@@ -1,0 +1,19 @@
+{
+  "dataProductDescriptor" : "1.0.0",
+  "info" : {
+    "fullyQualifiedName" : "urn:dpds:crifPlayground:dataproducts:salvatoreDamicisMovement:1",
+    "domain" : "salvatoredamicisRetail",
+    "name" : "salvatoreDamicisMovement",
+    "displayName" : "Salvatore Damicis Movement",
+    "description" : "Data Product that manages data generated from good movements",
+    "version" : "1.0.0",
+    "owner" : {
+      "id" : "salvatore.damicis@quantyca.it",
+      "name" : "Salvatore D'amicis"
+    }
+  },
+  "interfaceComponents" : {
+    "inputPorts" : [ ],
+    "outputPorts" : [ ]
+  }
+}
